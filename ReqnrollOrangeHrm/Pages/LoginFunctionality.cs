@@ -23,6 +23,10 @@ namespace ReqnrollOrangeHrm.Pages
             _DashBoard = _page.Locator("//h6[text()='Dashboard']");
         }
 
+        public async Task ValidateLoginPageAsync()
+        {
+            await Expect(_usernameInput).ToBeVisibleAsync();
+        }
         public async Task EnterUsernameAndPassword(string username, string password)
         {
             await _usernameInput.FillAsync(username);

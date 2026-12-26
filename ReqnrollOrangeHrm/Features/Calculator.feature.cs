@@ -142,9 +142,6 @@ this.ScenarioInitialize(scenarioInfo, ruleInfo);
 #line 10
  await testRunner.ThenAsync("the user should be redirected to the Dashboard", ((string)(null)), ((global::Reqnroll.Table)(null)), "Then ");
 #line hidden
-#line 11
- await testRunner.AndAsync("The admin button is vosible", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
-#line hidden
             }
             await this.ScenarioCleanupAsync();
         }

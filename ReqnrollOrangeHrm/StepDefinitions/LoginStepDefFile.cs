@@ -12,8 +12,9 @@ namespace ReqnrollOrangeHrm.StepDefinitions
         [Given("The user is on the LoginPage")]
         public async Task GivenTheUserIsOnTheLoginPage()
         {
-            Browserset b = new Browserset();
-            await b.UrlLoad();
+            
+
+            await Allpages.login.ValidateLoginPageAsync();
         }
 
         [When("The user enters Username as {string} and Password as {string}")]

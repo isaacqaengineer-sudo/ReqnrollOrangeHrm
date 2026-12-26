@@ -7,13 +7,14 @@ using System.Text;
 
 namespace ReqnrollOrangeHrm.Base
 {
+    [Binding]
     public class Browserset
     {
         protected IPlaywright playwright;
         protected IBrowser browser;
         protected IBrowserContext context;
         protected IPage page;
-        [BeforeScenario(Order =1)]
+        [BeforeScenario(Order = 1)]
         public async Task UrlLoad()
         {
             playwright = await Playwright.CreateAsync();
@@ -26,7 +27,7 @@ namespace ReqnrollOrangeHrm.Base
             await page.GotoAsync("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
             Allpages.initializeD(page);
         }
-        [AfterScenario(Order =3)]
+        [AfterScenario(Order = 3)]
         public async Task CloseBrowser()
         {
             await browser.CloseAsync();
